@@ -7,7 +7,7 @@ Home: https://github.com/anymail/django-anymail
 
 Package license: BSD-3-Clause
 
-Summary: Django email backends and webhooks for Mailgun, Mailjet, Postmark, SendGrid, SparkPost and more 
+Summary: Django email backends and webhooks for Mailgun, Mailjet, Postmark, SendGrid, SparkPost and more
 
 Development: https://github.com/anymail/django-anymail
 
@@ -15,7 +15,6 @@ Documentation: https://anymail.readthedocs.io/en/stable/
 
 Anymail integrates several transactional email service providers (ESPs) into Django, with a consistent API that lets you use ESP-added features without locking your code to a particular ESP.
 It currently fully supports Mailgun, Mailjet, Postmark, SendGrid, and SparkPost, and has limited support for Mandrill.
-
 
 Current build status
 ====================
